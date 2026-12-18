@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101c2c">
+  <meta name="description" content="Uma pequena surpresa de Natal está a caminho.">
+  <title>Uma carta a caminho</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="experience">
+    <svg class="art-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="santa-sleigh" viewBox="0 0 420 150">
+        <g fill="none" stroke="#815b3d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M56 32 48 16 39 12m9 4 2-12m-5 18-12-5m33 15L73 15l9-5m-9 5-2-12m5 20 12-6"/>
+          <path d="m87 84-10 23-19 10m45-27 4 19 18 7m-45-37-24 15-17-1m72-6 15 15 19 2"/>
+        </g>
+        <path fill="#a9794f" d="M69 62c8-15 35-19 51-9 10 6 13 19 7 28-7 11-27 13-45 8L65 83z"/>
+        <path fill="#bc8d60" d="m78 66-13-7-5-21-19-4-10 15 10 16 20 4 7 20z"/>
+        <path fill="#986643" d="m47 38-7-12 13 5 4 9z"/>
+        <ellipse cx="34" cy="49" rx="8" ry="6" fill="#ad3d35"/>
+        <circle cx="49" cy="45" r="2" fill="#25312d"/>
+        <path fill="none" stroke="#d7ae6d" stroke-width="4" d="M73 63c5 12 7 18 7 25m-3-7c31 14 67 19 114 14"/>
+        <path fill="none" stroke="#d9b477" stroke-width="3" d="M77 72c58-8 103-12 162-4"/>
+        <path fill="#d4b68f" d="M280 83c-16-5-20-20-10-30 8-8 21-7 30 1l17 31z"/>
+        <path fill="#953a32" d="M296 78c-3-18 4-34 20-40 17-6 32 2 37 19l10 35h-64z"/>
+        <path fill="#f3e7d4" d="M318 46c-5 8-5 22 2 28 6 6 16 8 24-1l-2-28z"/>
+        <ellipse cx="324" cy="48" rx="12" ry="10" fill="#f1c2a5"/>
+        <path fill="#f6eee1" d="M310 50c2 6 7 9 13 9 4 0 6-2 8-3 3 2 7 2 10 0-2 14-10 23-19 22-10-1-16-13-12-28z"/>
+        <path fill="#a63e36" d="M311 39c3-17 16-23 27-16l8 13-12-5-3 10z"/>
+        <path fill="#f8f2e7" d="M307 38c10-3 19-4 29-1l1 7c-11-2-20-2-30 2z"/>
+        <circle cx="346" cy="36" r="5" fill="#f8f2e7"/>
+        <circle cx="319" cy="47" r="1.5" fill="#3c3029"/>
+        <path fill="none" stroke="#f5e5ce" stroke-width="7" stroke-linecap="round" d="M310 61c-7 10-17 14-31 13"/>
+        <path fill="#a93430" d="M246 79h112c0 25-14 40-45 40h-38c-16 0-27-12-29-40z"/>
+        <path fill="#c65343" d="M248 79h112v9H248z"/>
+        <path fill="none" stroke="#e8c478" stroke-width="5" stroke-linecap="round" d="M242 129h111c20 0 29-10 27-20m-112 10v10m73-10v10"/>
+        <path fill="none" stroke="#edcd8c" stroke-width="2" d="M260 99c18 9 48 10 78 0"/>
+        <circle cx="300" cy="101" r="3" fill="#edcd8c"/>
+      </symbol>
+    </svg>
+    <div class="stars" aria-hidden="true"></div>
+    <header class="topbar">
+      <span class="brand"><span class="brand-star">✦</span> CORREIO DO POLO NORTE</span>
+      <span class="edition">ENTREGA ESPECIAL · 25 DE DEZEMBRO</span>
+    </header>
+
+    <section class="intro scene active" id="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span> UMA PEQUENA SURPRESA PARA TI <span></span></p>
+        <h1 id="intro-title">A magia está<br><em>a caminho.</em></h1>
+        <p class="intro-text">Há uma carta muito especial a viajar pelo céu. Queres descobrir onde ela vai aterrar?</p>
+        <button class="primary-button" id="locate" type="button">Encontrar-me <span aria-hidden="true">↗</span></button>
+        <button class="text-button" id="without-location" type="button">Continuar sem localização</button>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="moon"><span class="moon-star one">✦</span><span class="moon-star two">✧</span></div>
+        <svg class="intro-sleigh" viewBox="0 0 420 150"><use href="#santa-sleigh"/></svg>
+        <div class="intro-hill hill-back"></div><div class="intro-hill hill-front"></div>
+        <span class="hill-tree tree-a">✦</span><span class="hill-tree tree-b">✦</span>
+      </div>
+      <div class="intro-bottom">FEITO COM MAGIA <span>✦</span> PARA ALGUÉM ESPECIAL</div>
+    </section>
+
+    <section class="journey scene" id="journey" aria-label="A viagem da carta">
+      <div class="journey-heading">
+        <p class="eyebrow"><span></span> UMA ENTREGA MUITO ESPECIAL <span></span></p>
+        <h2 id="scene-title">A procurar-te pelo mundo...</h2>
+        <p id="scene-subtitle">O Pai Natal já está a caminho.</p>
+      </div>
+      <div class="stage" id="stage">
+        <div class="map-scene" aria-hidden="true">
+          <div class="map-fallback"><div class="map-grid"></div><span>✧</span></div>
+          <iframe id="map" title="Mapa da tua localização" loading="eager" referrerpolicy="no-referrer" tabindex="-1"></iframe>
+          <div class="map-tint"></div>
+          <div class="map-pin"><span>✦</span></div>
+          <div class="flying-sleigh"><svg viewBox="0 0 420 150"><use href="#santa-sleigh"/></svg></div>
+        </div>
+        <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>
+
+        <div class="house-scene" aria-hidden="true">
+          <div class="house-moon"></div>
+          <svg class="house-illustration" viewBox="0 0 640 440" role="presentation">
+            <path fill="#d9e8e4" d="M0 380 Q145 340 270 382 Q460 328 640 370 V440 H0Z"/>
+            <path fill="#a5cbc5" d="M0 410 Q130 375 260 414 Q460 370 640 402 V440 H0Z"/>
+            <path fill="#a94d40" d="M375 65h65v143h-65z"/>
+            <path fill="none" stroke="#d1846a" stroke-width="3" d="M375 91h65m-65 25h65m-65 25h65m-65 25h65m-49-75v25m32-51v26m-16 25v25m-16 0v25m32-25v25"/>
+            <path fill="#6d3932" d="M367 57h81v14h-81z"/>
+            <path fill="#fff8e9" d="M365 52q8-7 18-3 9-5 18 0 11-6 21 0 13-4 24 3v8h-81z"/>
+            <ellipse cx="407" cy="55" rx="19" ry="4" fill="#57332e"/>
+            <path fill="#e1c8a9" d="M155 236 319 116 486 236v142H155z"/>
+            <path fill="#98443c" d="M130 238 319 101 510 238l-15 17-176-126-175 126z"/>
+            <path fill="#f6f7ec" d="M130 238 319 101 510 238l-13 9-178-125-177 125z"/>
+            <rect x="203" y="250" width="70" height="66" rx="3" fill="#ffe2a0"/><path d="M238 250v66m-35-33h70" stroke="#ad735c" stroke-width="6"/>
+            <rect x="371" y="250" width="70" height="66" rx="3" fill="#ffe2a0"/><path d="M406 250v66m-35-33h70" stroke="#ad735c" stroke-width="6"/>
+            <path fill="#8d5544" d="M293 378v-81a28 28 0 0 1 56 0v81z"/><circle cx="337" cy="331" r="3" fill="#f1d197"/>
+            <path fill="#174c44" d="m75 370 25-75h-13l24-54 24 54h-13l25 75zM500 375l24-73h-12l23-53 23 53h-12l24 73z"/>
+            <path stroke="#fff9e9" stroke-width="7" stroke-linecap="round" d="M53 386h81m369 3h83"/>
+            <use href="#santa-sleigh" x="125" y="0" width="270" height="96"/>
+            <g class="roof-letter">
+              <g transform="translate(-163 -11) scale(1.4)">
+                <rect x="389" y="15" width="36" height="25" rx="2" fill="#fff3db" stroke="#b37b5e" stroke-width="2"/>
+                <path d="m390 17 17 12 17-12" fill="none" stroke="#b37b5e" stroke-width="2"/>
+                <circle cx="407" cy="29" r="3" fill="#b84a3e"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="room-scene" aria-hidden="true">
+          <svg class="room-illustration" viewBox="0 0 640 440" preserveAspectRatio="none" role="presentation">
+            <defs>
+              <linearGradient id="room-wall" x2="0" y2="1">
+                <stop stop-color="#385756"/><stop offset="1" stop-color="#59736b"/>
+              </linearGradient>
+              <linearGradient id="fire-glow" x2="0" y2="1">
+                <stop stop-color="#e7a65b" stop-opacity=".45"/><stop offset="1" stop-color="#e7a65b" stop-opacity="0"/>
+              </linearGradient>
+              <clipPath id="firebox"><path d="M254 330v-70a57 57 0 0 1 114 0v70z"/></clipPath>
+            </defs>
+            <path fill="url(#room-wall)" d="M0 0h640v360H0z"/>
+            <path fill="#d3b99a" d="M0 344h640v14H0z"/>
+            <path fill="#946851" d="M0 358h640v82H0z"/>
+            <path stroke="#b48368" stroke-width="2" opacity=".6" d="M0 389h640M0 421h640m-524-63-32 31m183-31-12 31m188-31 16 31m132-31 40 31M156 389l-34 32m179-32-7 32m190-32 21 32"/>
+
+            <rect x="34" y="58" width="147" height="197" rx="4" fill="#e9ddc9"/>
+            <rect x="46" y="70" width="123" height="173" fill="#294d60"/>
+            <circle cx="139" cy="99" r="15" fill="#f3e5bf"/>
+            <path fill="#bfd4cf" d="M46 205q32-24 62 0 32-30 61-4v42H46z"/>
+            <path fill="#e3eae0" d="M46 223q39-24 72 0 26-18 51-6v26H46z"/>
+            <g fill="#f9f0d7"><circle cx="68" cy="100" r="2"/><circle cx="90" cy="130" r="2"/><circle cx="123" cy="149" r="2"/><circle cx="65" cy="166" r="1.5"/><circle cx="151" cy="174" r="1.5"/></g>
+            <path stroke="#e9ddc9" stroke-width="8" d="M107.5 70v173M46 155h123"/>
+            <path fill="#f5ecdb" d="M25 251h165v11H25z"/>
+
+            <path fill="#d7bda0" d="M226 0h170v164H226z"/>
+            <path fill="#caa98d" d="M252 0h119v164H252z"/>
+            <path fill="none" stroke="#e4cab0" stroke-width="2" opacity=".7" d="M226 35h170M226 73h170M226 111h170M276 0v35m70 0v38m-91 0v38m80 0v42"/>
+            <path fill="#f1dfc8" d="M201 172h220v170H201z"/>
+            <path fill="#c6a88f" d="M218 185h186v157H218z"/>
+            <path fill="#503c37" d="M244 334v-76a67 67 0 0 1 134 0v76z"/>
+            <path fill="#392f30" d="M254 330v-70a57 57 0 0 1 114 0v70z"/>
+            <path fill="url(#fire-glow)" clip-path="url(#firebox)" d="M253 202h116v128H253z"/>
+            <path fill="#75483b" d="m271 316 73-3 10 13-84 3zm9-4 64 16-2 7-68-15z"/>
+            <g class="flames">
+              <path fill="#d26b3e" d="M280 317c-8-16 5-28 9-37 3 9 6 10 9 12 0-16 13-23 13-33 10 15 3 22 13 32 4-4 4-8 5-12 15 15 18 28 8 38z"/>
+              <path fill="#f4bc68" d="M295 318c-5-10 3-18 7-22 0 7 4 8 5 10 1-10 8-13 9-21 7 11 4 17 10 22 2-3 3-5 3-8 8 9 9 14 5 19z"/>
+            </g>
+            <path fill="#f7ead7" d="M189 157h244v17H189zM194 338h233v15H194z"/>
+            <path fill="none" stroke="#567453" stroke-width="7" stroke-linecap="round" d="M211 178q31 18 59 0 35 18 67 0 37 18 72 0"/>
+            <g fill="#c45748"><circle cx="237" cy="184" r="4"/><circle cx="306" cy="185" r="4"/><circle cx="379" cy="184" r="4"/></g>
+            <rect x="216" y="135" width="15" height="22" rx="2" fill="#f6e8cd"/><path fill="#f4bd6f" d="M221 133q2-9 6 0z"/>
+            <rect x="394" y="135" width="15" height="22" rx="2" fill="#f6e8cd"/><path fill="#f4bd6f" d="M399 133q2-9 6 0z"/>
+
+            <path fill="#79543d" d="M507 315h27v39h-27z"/>
+            <path fill="#214d3d" d="m521 67-37 60h14l-42 64h18l-46 66h21l-39 74h222l-40-74h20l-46-66h18l-42-64h14z"/>
+            <path fill="#32634b" d="m521 77-29 48h14l-37 61h18l-39 66h19l-37 67h183l-36-67h18l-40-66h18l-36-61h13z"/>
+            <path fill="#f1cc82" d="m521 52 4 10 11 1-8 7 2 11-9-6-10 6 3-11-8-7 11-1z"/>
+            <path fill="none" stroke="#dfbe7a" stroke-width="2" d="M480 179q40 27 81 0M463 232q58 37 116-1M448 288q72 38 145-1"/>
+            <g fill="#f2d394"><circle cx="508" cy="142" r="5"/><circle cx="546" cy="165" r="5"/><circle cx="485" cy="216" r="5"/><circle cx="553" cy="235" r="5"/><circle cx="493" cy="281" r="5"/><circle cx="569" cy="282" r="5"/></g>
+            <g fill="#c96859"><circle cx="531" cy="203" r="6"/><circle cx="512" cy="251" r="6"/><circle cx="551" cy="302" r="6"/><circle cx="471" cy="307" r="6"/></g>
+            <rect x="563" y="321" width="46" height="36" rx="2" fill="#bd5c50"/><path stroke="#f1d295" stroke-width="5" d="M586 321v36m-23-20h46"/>
+            <rect x="455" y="330" width="40" height="27" rx="2" fill="#d7ad71"/><path stroke="#f6ead3" stroke-width="4" d="M475 330v27m-20-15h40"/>
+
+            <g class="falling-letter">
+              <g transform="scale(1.5)">
+                <rect width="37" height="25" rx="2" fill="#fff3db" stroke="#b37b5e" stroke-width="2"/>
+                <path d="m1 2 17.5 12L36 2" fill="none" stroke="#b37b5e" stroke-width="2"/>
+                <circle cx="18.5" cy="14" r="3" fill="#b84a3e"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="snow-overlay" aria-hidden="true"></div>
+        <svg class="cloud-transition" viewBox="0 0 640 880" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="#eaf0e9">
+            <path d="M0 130h640v620H0z"/>
+            <ellipse cx="0" cy="135" rx="130" ry="80"/><ellipse cx="155" cy="125" rx="125" ry="92"/>
+            <ellipse cx="310" cy="130" rx="130" ry="70"/><ellipse cx="465" cy="120" rx="130" ry="90"/><ellipse cx="640" cy="135" rx="135" ry="80"/>
+            <ellipse cx="0" cy="745" rx="130" ry="80"/><ellipse cx="155" cy="755" rx="125" ry="92"/>
+            <ellipse cx="310" cy="750" rx="130" ry="70"/><ellipse cx="465" cy="760" rx="130" ry="90"/><ellipse cx="640" cy="745" rx="135" ry="80"/>
+          </g>
+          <path fill="none" stroke="#d8e5de" stroke-width="7" stroke-linecap="round" opacity=".65" d="M50 190q55-30 105-5m270 5q52-29 105-2M70 700q50 29 105 3m270-3q50 30 104 3"/>
+        </svg>
+      </div>
+      <div class="journey-controls">
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <button class="primary-button open-button" id="open-letter" type="button" hidden>Abrir a carta <span aria-hidden="true">↗</span></button>
+        <button class="text-button skip-button" id="skip" type="button">Saltar animação →</button>
+      </div>
+    </section>
+
+    <section class="letter-scene scene" id="letter-scene" aria-labelledby="letter-title">
+      <p class="eyebrow"><span></span> UMA CARTA PARA TI <span></span></p>
+      <div class="letter-wrap">
+        <div class="envelope-back" aria-hidden="true"></div>
+        <div class="letter-reveal">
+          <article class="letter-paper">
+            <span class="letter-spark">✦</span>
+            <p class="letter-date">UMA SURPRESA DE NATAL</p>
+            <h2 id="letter-title" tabindex="-1">Para alguém<br><em>muito especial,</em></h2>
+            <!-- Personaliza a mensagem abaixo antes de partilhar. -->
+            <div class="letter-message">
+              <p>Olá Fofinha</p>
+              <p>O mês passado ensinou-me que a distância pode ser desafiante, mas este Natal quero que traga algo de especial.</p>
+              <p>Este Natal, a tua prenda não cabe debaixo da árvore.</p>
+              <p>É uma aventura para vivermos juntos, cheia de momentos por descobrir.</p>
+              <p>Que aventura será esta? Isso ainda é segredo... Mas esta é apenas a primeira pista. ✨</p>
+            </div>
+            <p class="signature">Com muito carinho, <span>♥</span></p>
+          </article>
+        </div>
+        <div class="envelope-front" aria-hidden="true"></div>
+        <div class="envelope-flap" aria-hidden="true"></div>
+      </div>
+      <button class="text-button replay" id="replay" type="button">↺ &nbsp; Ver a viagem novamente</button>
+    </section>
+    <footer>UMA PITADA DE MAGIA, SÓ PARA TI <span>✦</span></footer>
+  </main>
+</body>
+</html>
